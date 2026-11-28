@@ -1,0 +1,159 @@
+{
+  "exportedAt": "2026-11-28T14:53:12.195Z",
+  "prototype": "Voice2Future",
+  "contributions": [
+    {
+      "id": "s1",
+      "person": "Parent",
+      "type": "need",
+      "category": "education",
+      "lang": "en-IN",
+      "message": "Our children need a quiet place to study after school."
+    },
+    {
+      "id": "s2",
+      "person": "Retired Teacher",
+      "type": "skill",
+      "category": "education",
+      "lang": "en-IN",
+      "message": "I can teach mathematics for two hours each evening."
+    },
+    {
+      "id": "s3",
+      "person": "College Volunteer",
+      "type": "skill",
+      "category": "education",
+      "lang": "en-IN",
+      "message": "I can teach computer basics on weekends."
+    },
+    {
+      "id": "s4",
+      "person": "Community Representative",
+      "type": "resource",
+      "category": "education",
+      "lang": "en-IN",
+      "message": "An unused community hall may be available with permission."
+    },
+    {
+      "id": "s5",
+      "person": "Local Shopkeeper",
+      "type": "resource",
+      "category": "education",
+      "lang": "en-IN",
+      "message": "I may be able to donate notebooks and pencils for students."
+    },
+    {
+      "id": "u1795224459653",
+      "person": "Sunday English Volunteer",
+      "type": "skill",
+      "category": "education",
+      "lang": "en-IN",
+      "message": "I can teach English to children every Sunday for two hours."
+    },
+    {
+      "id": "u1795358853739",
+      "person": "Telugu Community Parent",
+      "type": "need",
+      "category": "education",
+      "lang": "te-IN",
+      "message": "మా గ్రామంలో పిల్లలకు చదువుకోవడానికి ఒక మంచి స్థలం కావాలి."
+    },
+    {
+      "id": "u1795663619012",
+      "person": "Local Resident",
+      "type": "need",
+      "category": "environment",
+      "lang": "en-IN",
+      "message": "Our neighbourhood needs more trees and cleaner public spaces."
+    },
+    {
+      "id": "u1795663749366",
+      "person": "Student Volunteer",
+      "type": "skill",
+      "category": "environment",
+      "lang": "en-IN",
+      "message": "I can organise tree-planting activities on weekends."
+    },
+    {
+      "id": "u1795663768020",
+      "person": "Local Gardener",
+      "type": "skill",
+      "category": "environment",
+      "lang": "en-IN",
+      "message": "I can teach residents how to care for plants."
+    },
+    {
+      "id": "u1795663782990",
+      "person": "Community Organisation",
+      "type": "resource",
+      "category": "environment",
+      "lang": "en-IN",
+      "message": "We may be able to provide 20 saplings for planting."
+    },
+    {
+      "id": "u1795663795388",
+      "person": "Resident Association",
+      "type": "resource",
+      "category": "environment",
+      "lang": "en-IN",
+      "message": "We can help identify a suitable place for planting trees."
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1795358983037",
+      "goal": "education",
+      "name": "Community Learning Centre",
+      "location": "",
+      "status": "draft",
+      "created": "2026-11-22T14:49:43.037Z",
+      "matches": {
+        "need": 2,
+        "skill": 3,
+        "resource": 2
+      },
+      "entries": {
+        "need": [
+          "Parent: Our children need a quiet place to study after school.",
+          "Telugu Community Parent: మా గ్రామంలో పిల్లలకు చదువుకోవడానికి ఒక మంచి స్థలం కావాలి."
+        ],
+        "skill": [
+          "Retired Teacher: I can teach mathematics for two hours each evening.",
+          "College Volunteer: I can teach computer basics on weekends.",
+          "Sunday English Volunteer: I can teach English to children every Sunday for two hours."
+        ],
+        "resource": [
+          "Community Representative: An unused community hall may be available with permission.",
+          "Local Shopkeeper: I may be able to donate notebooks and pencils for students."
+        ]
+      }
+    },
+    {
+      "goal": "environment",
+      "name": "Greener Neighbourhood Initiative",
+      "location": "",
+      "entries": {
+        "need": [
+          "Local Resident: Our neighbourhood needs more trees and cleaner public spaces."
+        ],
+        "skill": [
+          "Student Volunteer: I can organise tree-planting activities on weekends.",
+          "Local Gardener: I can teach residents how to care for plants."
+        ],
+        "resource": [
+          "Community Organisation: We may be able to provide 20 saplings for planting.",
+          "Resident Association: We can help identify a suitable place for planting trees."
+        ]
+      },
+      "matches": {
+        "need": 1,
+        "skill": 2,
+        "resource": 2
+      },
+      "id": "p1795668494257_49140",
+      "status": "draft",
+      "created": "2026-11-26T04:48:14.257Z"
+    }
+  ],
+  "nextId": 1
+}
