@@ -23,7 +23,6 @@ Open index.html directly in Chrome, or serve the folder with `python -m http.ser
 Vanilla HTML/CSS/JavaScript, nginx container, browser Web Speech API and speech synthesis. Recognition depends on browser, permission, internet and provider availability; transcription can be incorrect, so manual review is required. No external model API or paid key is configured. Browser speech services may process audio remotely; avoid personal or sensitive data. Typed fallback works without speech service. Matching uses category and keywords, not an LLM, and does not verify availability, permissions or consent. Local storage is per browser/origin; backups are portable. No shared backend, authentication or verified impact. English synthesis voice availability varies.
 
 ## Verification status
-## Verification status
 
 Voice2Future V5 was tested on 28 November 2026.
 
