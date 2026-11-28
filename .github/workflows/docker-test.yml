@@ -1,0 +1,44 @@
+name: Voice2Future Docker Test
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  docker-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout source code
+        uses: actions/checkout@v4
+
+      - name: Validate Docker Compose
+        run: docker compose config
+
+      - name: Start Voice2Future
+        run: docker compose up -d
+
+      - name: Verify application
+        run: |
+          curl --fail --silent --show-error \
+            --retry 15 --retry-connrefused \
+            --retry-delay 2 --max-time 10 \
+            http://localhost:8080/ \
+            -o /tmp/voice2future.html
+          grep -q "Voice2Future" /tmp/voice2future.html
+          echo "Voice2Future startup test passed"
+
+      - name: Show Docker status
+        if: always()
+        run: |
+          docker compose ps
+          docker compose logs
+
+      - name: Stop containers
+        if: always()
+        run: docker compose down
